@@ -1,0 +1,10 @@
+{
+  "show_url": "https://detail.damai.cn/item.htm?id=请替换为你的演出ID",
+  "sale_time": "2026-12-25 10:00:00",
+  "quantity": 2,
+  "session": "12月25日 周五 19:30",
+  "tier": "1280",
+  "viewers": ["我的名字", "朋友的名字"],
+  "browser_profile": "D:\\DSH\\damai-grabber\\chrome-profile",
+  "stop_before_payment": true
+}
