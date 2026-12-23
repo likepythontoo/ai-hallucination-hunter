@@ -41,8 +41,6 @@ python -m http.server 8000   # 然后访问 http://localhost:8000
 |---|---|
 | `index.html` | 全部源码（HTML + CSS + JS + 20 张 AI 生成底图 base64 内嵌），约 1.8MB |
 | `app-release.zip` | 发布用代码包（与 index.html 内容一致） |
-| `damai-grabber/` | 大麦半自动抢票脚本（Python，个人自用） |
-| `tools/` | 杂项小工具 |
 | `整体说明.md` | 工作区整体说明与版本线 |
 
 ## 架构说明
