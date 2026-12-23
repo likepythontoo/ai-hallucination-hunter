@@ -7,8 +7,3 @@ _check.js
 # 编辑器
 .vscode/
 .idea/
-
-# 大麦项目（本地保留，不入库）
-damai-grabber/
-tools/
-damai-ticket-feasibility.md
