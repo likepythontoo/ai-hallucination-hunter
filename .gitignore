@@ -1,0 +1,9 @@
+# 验收残留 / 临时文件
+_*.js
+_check.js
+*.tmp
+~$*
+
+# 编辑器
+.vscode/
+.idea/
